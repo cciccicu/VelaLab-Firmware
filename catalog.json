@@ -1,0 +1,1710 @@
+{
+  "devices": {
+    "n66": {
+      "name": "小米手环 9",
+      "model_number": "M2345B1",
+      "product": "miwear.watch.n66cn",
+      "public": true,
+      "default": "3.1.32",
+      "versions": {
+        "3.1.32": {
+          "sha256": "489f20502ae2ee371d06aac055a934ca9e1d9a0dd84ae4804409a8dc4eebc0ec",
+          "quick_app_note": null
+        },
+        "3.1.35": {
+          "sha256": "7e4e76d4b5b055eb0131698224ea65079de1e6bdcfe97fc07e94a67cc5632ebe",
+          "quick_app_note": null
+        },
+        "3.1.17": {
+          "sha256": "38d1681ec71b39acfdff9181fc9cc3aa5513a052ae1c17c550fc6b5d725bf711",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n66nfc": {
+      "name": "小米手环 9 NFC",
+      "model_number": "M2346B1",
+      "product": "miwear.watch.n66nfc",
+      "public": true,
+      "default": "3.1.35",
+      "versions": {
+        "3.1.35": {
+          "sha256": "7e4e76d4b5b055eb0131698224ea65079de1e6bdcfe97fc07e94a67cc5632ebe",
+          "quick_app_note": null
+        },
+        "3.1.32": {
+          "sha256": "489f20502ae2ee371d06aac055a934ca9e1d9a0dd84ae4804409a8dc4eebc0ec",
+          "quick_app_note": null
+        },
+        "3.1.17": {
+          "sha256": "38d1681ec71b39acfdff9181fc9cc3aa5513a052ae1c17c550fc6b5d725bf711",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n67": {
+      "name": "小米手环 9 Pro",
+      "model_number": "M2401B1",
+      "product": "miwear.watch.n67cn",
+      "public": true,
+      "default": "3.1.190",
+      "versions": {
+        "3.1.190": {
+          "sha256": "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4",
+          "quick_app_note": null
+        },
+        "3.1.187": {
+          "sha256": "6d33afe200897d6c307f98738176d95c55e86ca568c4a4fb8d8f653c43924cd2",
+          "quick_app_note": null
+        },
+        "3.1.175": {
+          "sha256": "a8274e4cb29c427e020d08b7be109478750fb883498fd4bab0aad2064ef7131c",
+          "quick_app_note": null
+        },
+        "3.1.171": {
+          "sha256": "01591845f76e7ec83f20f454fc8de89ae0c583131400dd5956a2de5030cc1c4e",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n67gl": {
+      "name": "小米手环 9 Pro 国际版",
+      "model_number": "M2402B1",
+      "product": "miwear.watch.n67gl",
+      "public": true,
+      "default": "2.1.59",
+      "versions": {
+        "2.1.59": {
+          "sha256": "9017b45490b9f904494b120bf25441bbb034b83cdfbc3baafcd3132c729ae976",
+          "quick_app_note": "launch_crash"
+        }
+      }
+    },
+    "o66": {
+      "name": "小米手环 10",
+      "model_number": "M2457B1",
+      "product": "miwear.watch.o66cn",
+      "public": true,
+      "default": "3.1.33",
+      "versions": {
+        "3.1.33": {
+          "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+          "quick_app_note": null
+        },
+        "3.1.28": {
+          "sha256": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
+          "quick_app_note": null
+        },
+        "3.1.26": {
+          "sha256": "d4e61778eee0b051fc599c3f7adb79b2d087c1636109a386fe18ec28d206f4e5",
+          "quick_app_note": null
+        },
+        "3.1.23": {
+          "sha256": "1a1bc068db451d136c533aae5ba4998af6cbe4fa5938f97330672baf801d99f2",
+          "quick_app_note": null
+        },
+        "3.1.16": {
+          "sha256": "435fd32b5a23e4ed81f712a7047fdcd4a4577fdfffa7a9f38e0d8bac7a6470d9",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o66nfc": {
+      "name": "小米手环 10 NFC",
+      "model_number": "M2456B1",
+      "product": "miwear.watch.o66nfc",
+      "public": true,
+      "default": "3.1.33",
+      "versions": {
+        "3.1.33": {
+          "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+          "quick_app_note": null
+        },
+        "3.1.28": {
+          "sha256": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
+          "quick_app_note": null
+        },
+        "3.1.26": {
+          "sha256": "d4e61778eee0b051fc599c3f7adb79b2d087c1636109a386fe18ec28d206f4e5",
+          "quick_app_note": null
+        },
+        "3.1.23": {
+          "sha256": "1a1bc068db451d136c533aae5ba4998af6cbe4fa5938f97330672baf801d99f2",
+          "quick_app_note": null
+        },
+        "3.1.16": {
+          "sha256": "435fd32b5a23e4ed81f712a7047fdcd4a4577fdfffa7a9f38e0d8bac7a6470d9",
+          "quick_app_note": null
+        }
+      }
+    },
+    "p67": {
+      "name": "小米手环 10 Pro",
+      "model_number": "M2551B1",
+      "product": "miwear.watch.p67cn",
+      "public": true,
+      "default": "3.101.043",
+      "versions": {
+        "3.101.043": {
+          "sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+          "quick_app_note": null
+        },
+        "4.103.060": {
+          "sha256": "722993fbfdef2fe96456fe026ca8a28310a4c701f9a3e6e0e63498fdf6f1e603",
+          "quick_app_note": null
+        },
+        "4.103.053": {
+          "sha256": "4df172ed28cd7b9b9a558eec3d5de868691b23fe5e0e08f6cac8fc9aa3e29071",
+          "quick_app_note": null
+        },
+        "3.101.036": {
+          "sha256": "17a1ea48d58117c50223faf36ecc66bd0d42828495ef9a219e84ef3168e11f71",
+          "quick_app_note": null
+        },
+        "3.101.028": {
+          "sha256": "6534235d895ffd36adf57e5fde88110c51445439315e4c751a52a44e75251784",
+          "quick_app_note": null
+        },
+        "3.101.021": {
+          "sha256": "5b17ada0842d2773694935cd1ead018d8ed38afc27dbff51b5062260cd98c0eb",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q66": {
+      "name": "小米手环 11",
+      "model_number": "M2616B1",
+      "product": "miwear.watch.q66cn",
+      "public": true,
+      "default": "4.100.179",
+      "versions": {
+        "4.100.179": {
+          "sha256": "a93678a9bfff68dfa36fe3ff59f8ae2c4040156c75d7559bd3fe2ab2e90ac951",
+          "quick_app_note": null
+        },
+        "4.100.211": {
+          "sha256": "ccb3eabf9de3745fcc8f81e2d7fc2251e8974df9119406b00e5b28fb528830b2",
+          "quick_app_note": null
+        },
+        "4.100.230": {
+          "sha256": "8935222ef318c79dcb9138876cdd5c3cee52cf0830de5087d1fa1e34b918fc54",
+          "quick_app_note": null
+        },
+        "4.100.215": {
+          "sha256": "6c340dca35b3b09ba12a4f1825684c07450189f64bbe41b03334fa19f4cf9269",
+          "quick_app_note": null
+        },
+        "4.100.188": {
+          "sha256": "a763dd721183f366d8b64d1e3a410b64674d1e864df09a7f9da3225108259718",
+          "quick_app_note": null
+        },
+        "4.100.177": {
+          "sha256": "6fc21448c6a382191b9ec2c5be444bc2b9c0a578ca4b3331f443210b2e37d06b",
+          "quick_app_note": null
+        },
+        "4.100.155": {
+          "sha256": "f1c824fef81d8c3b23db7ea6bb5eeb39ae3b480453b2fb2783ef96d704d0437f",
+          "quick_app_note": null
+        },
+        "4.100.139": {
+          "sha256": "a02b7af5959e1bb98d35a5b98dca075dd0aa8a4e02ebe00b8d6f7ec1fe9a1c16",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q66nfc": {
+      "name": "小米手环 11 NFC",
+      "model_number": "M2617B1",
+      "product": "miwear.watch.q66nfc",
+      "public": true,
+      "default": "4.100.211",
+      "versions": {
+        "4.100.211": {
+          "sha256": "ccb3eabf9de3745fcc8f81e2d7fc2251e8974df9119406b00e5b28fb528830b2",
+          "quick_app_note": null
+        },
+        "4.100.179": {
+          "sha256": "a93678a9bfff68dfa36fe3ff59f8ae2c4040156c75d7559bd3fe2ab2e90ac951",
+          "quick_app_note": null
+        },
+        "4.100.230": {
+          "sha256": "8935222ef318c79dcb9138876cdd5c3cee52cf0830de5087d1fa1e34b918fc54",
+          "quick_app_note": null
+        },
+        "4.100.215": {
+          "sha256": "6c340dca35b3b09ba12a4f1825684c07450189f64bbe41b03334fa19f4cf9269",
+          "quick_app_note": null
+        },
+        "4.100.188": {
+          "sha256": "a763dd721183f366d8b64d1e3a410b64674d1e864df09a7f9da3225108259718",
+          "quick_app_note": null
+        },
+        "4.100.177": {
+          "sha256": "6fc21448c6a382191b9ec2c5be444bc2b9c0a578ca4b3331f443210b2e37d06b",
+          "quick_app_note": null
+        },
+        "4.100.155": {
+          "sha256": "f1c824fef81d8c3b23db7ea6bb5eeb39ae3b480453b2fb2783ef96d704d0437f",
+          "quick_app_note": null
+        },
+        "4.100.139": {
+          "sha256": "a02b7af5959e1bb98d35a5b98dca075dd0aa8a4e02ebe00b8d6f7ec1fe9a1c16",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n62": {
+      "name": "小米 Watch S3",
+      "model_number": "M2313W1",
+      "product": "mijia.watch.n62",
+      "public": true,
+      "default": "4.8.0",
+      "versions": {
+        "4.8.0": {
+          "sha256": "26b986cfcd8c4b2cd85aeacb0572defb1e38e9eee68c31d82c112150c8f86e8d",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n62lte": {
+      "name": "小米 Watch S3 eSIM",
+      "model_number": "M2311W1",
+      "product": "mijia.watch.n62lte",
+      "public": true,
+      "default": "4.7.0",
+      "versions": {
+        "4.7.0": {
+          "sha256": "87c451e61100c2ef92b24e91a897867cab6bcd0d1d9df929c9c13100f1cd6e95",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n62w": {
+      "name": "小米 Watch S3 国际版",
+      "model_number": "M2323W1",
+      "product": "mijia.watch.n62w",
+      "public": true,
+      "default": "2.6.0",
+      "versions": {
+        "2.6.0": {
+          "sha256": "6c364148207feee717bd4f2c86e75387a2515a2441c1cb24be55ace35e515550",
+          "quick_app_note": "no_service"
+        }
+      }
+    },
+    "n62car": {
+      "name": "小米 Watch S3 SU7 限定版 (N62CAR)",
+      "model_number": "M2311W1",
+      "product": "mijia.watch.n62car",
+      "public": true,
+      "default": "5.3.0",
+      "versions": {
+        "5.3.0": {
+          "sha256": "a0cd41f486167e5f4791e6f4b45a897b356bd67b4fabeb76fd04dceee060281a",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n62cg": {
+      "name": "小米 Watch S3 SU7 限定版 (N62CG)",
+      "model_number": "M2311W1",
+      "product": "mijia.watch.n62cg",
+      "public": true,
+      "default": "5.4.0",
+      "versions": {
+        "5.4.0": {
+          "sha256": "49a846968fcf3b9dab105ed047f91d3eac75e196eebd769ea471fbe227894e76",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o62": {
+      "name": "小米 Watch S4",
+      "model_number": "M2425W1",
+      "product": "mijia.watch.o62",
+      "public": true,
+      "default": "3.201.79",
+      "versions": {
+        "3.201.79": {
+          "sha256": "f86aa1eb53c7305cfc8907f86a0df76ef7a9b37f364b73e1cdc71dddc538f557",
+          "quick_app_note": null
+        },
+        "3.101.47": {
+          "sha256": "b0ac4b75faa287f9b8cb6e77f9ffa5f16c54b403f272e1ebff0acfbdf5fa3878",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o62lte": {
+      "name": "小米 Watch S4 eSIM",
+      "model_number": "M2424W1",
+      "product": "mijia.watch.o62lte",
+      "public": true,
+      "default": "3.202.79",
+      "versions": {
+        "3.202.79": {
+          "sha256": "45a9a987bc501b8851fc6668901d1bc07a1d2b80c61d82213020a3e62968b437",
+          "quick_app_note": null
+        },
+        "3.102.47": {
+          "sha256": "7d80f0da8bb14514022536e7335809a652492f55e7419071b107a981bd456613",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o62gl": {
+      "name": "小米 Watch S4 国际版",
+      "model_number": "M2425W1",
+      "product": "mijia.watch.o62gl",
+      "public": true,
+      "default": "5.4.2",
+      "versions": {
+        "5.4.2": {
+          "sha256": "e7f01d111f3283591c445abfb4e8b48209b9cf470a22ba76b62abe6123b764cd",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n62s": {
+      "name": "小米 Watch S4 Sport",
+      "model_number": "M2312W1",
+      "product": "mijia.watch.n62s",
+      "public": true,
+      "default": "3.111.032",
+      "versions": {
+        "3.111.032": {
+          "sha256": "a9933b6882bc56fd491cd947024efb1e5b16eb24ca68e660566e169cf5297c4b",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o63": {
+      "name": "小米 Watch S4 41mm",
+      "model_number": "M2502W1",
+      "product": "miwear.watch.o63",
+      "public": true,
+      "default": "3.100.032",
+      "versions": {
+        "3.100.032": {
+          "sha256": "0d9cb699f49f9f254b7d685c462793c8e2a75562b92801a8e9fd3caea3b765e3",
+          "quick_app_note": null
+        },
+        "3.100.006": {
+          "sha256": "acc1e8b096059e25e65761e200d2f4d0ff821388766434861926384d480a0a7e",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o62m": {
+      "name": "小米 Watch S4 15 周年版",
+      "model_number": "M2426W1",
+      "product": "mijia.watch.o62m",
+      "public": true,
+      "default": "3.1.115",
+      "versions": {
+        "3.1.115": {
+          "sha256": "02222e2c88d7332e8d1624cd666072f4e974370f769542db4cfc4f5960be240f",
+          "quick_app_note": null
+        }
+      }
+    },
+    "p62": {
+      "name": "小米 Watch S5 46mm",
+      "model_number": "M2530W1",
+      "product": "miwear.watch.p62",
+      "public": true,
+      "default": "4.103.055",
+      "versions": {
+        "4.103.055": {
+          "sha256": "477156f29cd4a3ab54fb29c36cf5c25ee79c5bf57210ab6cdb34f6f84ffd538c",
+          "quick_app_note": null
+        },
+        "4.103.084": {
+          "sha256": "b0978f9b24a89e8343c9df8545a094620c674fabb7019248fb11507f602630a0",
+          "quick_app_note": null
+        },
+        "3.101.044": {
+          "sha256": "1547eec7307f30236c8a6b972e57cc8440538fd6c51778b08ddacbd98966fe96",
+          "quick_app_note": null
+        },
+        "3.101.038": {
+          "sha256": "3e1bc02090a98205cc90e9c835e3273ba9cb2fffad01f864a7308b08565450d8",
+          "quick_app_note": null
+        },
+        "3.102.036": {
+          "sha256": "5e104c90f9256cdda85c91c785874242646d39d8249e7ccb7fec298de32e093c",
+          "quick_app_note": null
+        },
+        "3.102.035": {
+          "sha256": "37669458e5b5de510886b3fb8c03474b05f226fa511599ab446d347e3b12f1d2",
+          "quick_app_note": null
+        }
+      }
+    },
+    "p62lte": {
+      "name": "小米 Watch S5 46mm eSIM",
+      "model_number": "M2517W1",
+      "product": "miwear.watch.p62lte",
+      "public": true,
+      "default": "4.113.071",
+      "versions": {
+        "4.113.071": {
+          "sha256": "dc75597ccf6b6d920d2b182bc726f5d48eb08a7000329a9eb80230d03d9e51c3",
+          "quick_app_note": null
+        },
+        "4.113.084": {
+          "sha256": "e6b2d0dd3d4d229a95e4a52f953777e1f6ab62924195e49be0aceae04b939f79",
+          "quick_app_note": null
+        },
+        "3.111.044": {
+          "sha256": "4bc5da4b966e159bf847dd72f2b1a11903688f961c66ca12019a58b845ddd9a2",
+          "quick_app_note": null
+        },
+        "3.111.038": {
+          "sha256": "fd052fd12346312a1813081c05dce37d1ec660f869e3d59e7cc8fc5054445f6f",
+          "quick_app_note": null
+        },
+        "3.112.036": {
+          "sha256": "598173e8470cd2f50d760cba774874876785156e5dd7eb88dfcf2953946907ba",
+          "quick_app_note": null
+        },
+        "3.112.035": {
+          "sha256": "adbe74f0392aeb31dbd4950fd969b60034fd4a21541ac2a799e504a1dd3d7d55",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q63": {
+      "name": "小米 Watch S5 41mm",
+      "model_number": "M2606W1",
+      "product": "miwear.watch.q63",
+      "public": true,
+      "default": "4.101.020",
+      "versions": {
+        "4.101.020": {
+          "sha256": "4eabac7217a24fce2b43aa10fd3ae10e1f4c516e557f64f585c97e0c58f02570",
+          "quick_app_note": null
+        },
+        "4.101.038": {
+          "sha256": "a63379481cac5fb47532c695db75e54467e0a445152eaf1043b488ccc2bf2220",
+          "quick_app_note": null
+        },
+        "4.101.026": {
+          "sha256": "5cbe8fcf0053966c6d4129e8f1c9143c7d233ae5d5447d9ef5f74ef0dac97a4f",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o65": {
+      "name": "REDMI Watch 5",
+      "model_number": "M2427W1",
+      "product": "miwear.watch.o65",
+      "public": true,
+      "default": "3.100.105",
+      "versions": {
+        "3.100.105": {
+          "sha256": "987d7afed0b598f48040d16921574eed16cc7726aabfdcfc62d5cab2061b2063",
+          "quick_app_note": null
+        },
+        "3.100.102": {
+          "sha256": "ba16af3e97db3dc5bb4f6ad5f5f3dd99aad643ed0ee2d9c098b95d32b6dc16c1",
+          "quick_app_note": null
+        },
+        "3.100.096": {
+          "sha256": "0447148904532256cf75e161e3e3139d47d4f34bfb669d5ce879831f6debec71",
+          "quick_app_note": null
+        },
+        "3.100.038": {
+          "sha256": "b1ade3368a4fee31bb9735e6a6e9f26aa87872e0bccacbd9a4d871208c2ace8a",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o65m": {
+      "name": "REDMI Watch 5 eSIM",
+      "model_number": "M2428W1",
+      "product": "miwear.watch.o65m",
+      "public": true,
+      "default": "3.110.078",
+      "versions": {
+        "3.110.078": {
+          "sha256": "5ad781562380974ce79df192ae01f86af52cccc1d36c5d15fb1484bd7372c0ed",
+          "quick_app_note": null
+        },
+        "3.110.075": {
+          "sha256": "e71295c4a7469c22ea81c165be79f39fcb4f68225bc4b963cecee8f305a6427e",
+          "quick_app_note": null
+        },
+        "3.110.029": {
+          "sha256": "d8cd831c63e508829f1ed6e074a71bee61bb4db96513b2ce5d15cf9161d5ed81",
+          "quick_app_note": null
+        }
+      }
+    },
+    "p65": {
+      "name": "REDMI Watch 6",
+      "model_number": "M2523W1",
+      "product": "miwear.watch.p65",
+      "public": true,
+      "default": "3.100.043",
+      "versions": {
+        "3.100.043": {
+          "sha256": "662aa7db5dd7ec98c4b7da0f7bec3066478ff45563c57b4cf3f16a2558cbc987",
+          "quick_app_note": null
+        },
+        "3.100.039": {
+          "sha256": "3036eae133d30bb0e24811ca52468511bf3a8afa339846b2206d7c8f2d6616d8",
+          "quick_app_note": null
+        },
+        "3.100.031": {
+          "sha256": "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8",
+          "quick_app_note": null
+        },
+        "3.100.023": {
+          "sha256": "bcbffc95f7438fafecc1ff7a04654cddc2058167116e3173ae94972c70be9b6c",
+          "quick_app_note": null
+        },
+        "3.1.225": {
+          "sha256": "cec69acae51bdf7e71ad4d4978846518f156ee79cfe89baec6d9ff6624b9f359",
+          "quick_app_note": null
+        },
+        "3.1.221": {
+          "sha256": "b54044c3bc5da403a2e06ad76b35333e1cdf2ca0cdbdcf7e5410bb80db962649",
+          "quick_app_note": null
+        },
+        "3.1.209": {
+          "sha256": "a46d53d6f45449a835685d51753735b62c158b733fc904f5826d5aaa0d4475ce",
+          "quick_app_note": null
+        }
+      }
+    },
+    "p65gl": {
+      "name": "REDMI Watch 6 国际版",
+      "model_number": "M2523W1",
+      "product": "miwear.watch.p65gl",
+      "public": true,
+      "default": "3.200.085",
+      "versions": {
+        "3.200.085": {
+          "sha256": "a764975d15c43d61645dd4ea485dfb3a95b6f08975e79d333b43edd5fb460df3",
+          "quick_app_note": null
+        },
+        "3.200.087": {
+          "sha256": "9300a33517a18c96ff54abec7f488fa6fe05824556ae3d4e1bc7db3abc93b42f",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o63w": {
+      "name": "小米 Watch S4 41mm 国际版",
+      "model_number": "M2502W1",
+      "product": "miwear.watch.o63w",
+      "public": false,
+      "default": "3.2.76",
+      "versions": {
+        "3.2.76": {
+          "sha256": "48c0c9ed4506267c16de40ebc0820428e2d5474c4f2831ce7779fcaf1793122d",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q63gl": {
+      "name": "小米 Watch S5 41mm 国际版",
+      "model_number": "M2606W1",
+      "product": "miwear.watch.q63gl",
+      "public": false,
+      "default": "4.201.050",
+      "versions": {
+        "4.201.050": {
+          "sha256": "521f0c96b3fa6858d33152c5864c81a28377230d985eab5a080bbeb84679f25c",
+          "quick_app_note": null
+        }
+      }
+    },
+    "p62g": {
+      "name": "小米 Watch S5 46mm 国际版",
+      "model_number": "M2530W1",
+      "product": "miwear.watch.p62g",
+      "public": false,
+      "default": "3.222.007",
+      "versions": {
+        "3.222.007": {
+          "sha256": "fb04bf9e6006cdac46ec208004d480c06a0090928f62aa87518a34493e6e00e5",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q66gl": {
+      "name": "小米手环 11 国际版",
+      "model_number": "M2616B1",
+      "product": "miwear.watch.q66gl",
+      "public": false,
+      "default": "4.200.086",
+      "versions": {
+        "4.200.086": {
+          "sha256": "9b9c9726961d972eae394c8d4d92229d87dd0da6a05021546040846ca00681eb",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o65w": {
+      "name": "REDMI Watch 5 国际版",
+      "model_number": "M2462W1",
+      "product": "miwear.watch.o65w",
+      "public": false,
+      "default": "2.2.111",
+      "versions": {
+        "2.2.111": {
+          "sha256": "fea6a21d71c4575e8a89dd986d3491819dc53cc166390f94c15b454a32c578d6",
+          "quick_app_note": "no_service"
+        }
+      }
+    },
+    "q66gln": {
+      "name": "小米手环 11 GLN",
+      "model_number": "M2617B1",
+      "product": "miwear.watch.q66gln",
+      "public": false,
+      "default": "4.200.086",
+      "versions": {
+        "4.200.086": {
+          "sha256": "9b9c9726961d972eae394c8d4d92229d87dd0da6a05021546040846ca00681eb",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q66glt": {
+      "name": "小米手环 11 GLT",
+      "model_number": "M2617B1",
+      "product": "miwear.watch.q66glt",
+      "public": false,
+      "default": "4.200.086",
+      "versions": {
+        "4.200.086": {
+          "sha256": "9b9c9726961d972eae394c8d4d92229d87dd0da6a05021546040846ca00681eb",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q66glu": {
+      "name": "小米手环 11 GLU",
+      "model_number": "M2617B1",
+      "product": "miwear.watch.q66glu",
+      "public": false,
+      "default": "4.200.086",
+      "versions": {
+        "4.200.086": {
+          "sha256": "9b9c9726961d972eae394c8d4d92229d87dd0da6a05021546040846ca00681eb",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n66gl": {
+      "name": "小米手环 9 国际版",
+      "model_number": "M2345B1",
+      "product": "miwear.watch.n66gl",
+      "public": false,
+      "default": "2.3.98",
+      "versions": {
+        "2.3.98": {
+          "sha256": "08dc79298923afc8e8c29690f86a36054283a7862253268059e7302c115663a0",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o66gl": {
+      "name": "小米手环 10 国际版",
+      "model_number": "M2459B1",
+      "product": "miwear.watch.o66gl",
+      "public": false,
+      "default": "3.2.7",
+      "versions": {
+        "3.2.7": {
+          "sha256": "6c0e88e2e788b28cd03c23ef2ab5e1329e5330a3819ed66955357fe18e9b6437",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o66glt": {
+      "name": "小米手环 10 GLT",
+      "model_number": "M2459B1",
+      "product": "miwear.watch.o66glt",
+      "public": false,
+      "default": "3.2.7",
+      "versions": {
+        "3.2.7": {
+          "sha256": "6c0e88e2e788b28cd03c23ef2ab5e1329e5330a3819ed66955357fe18e9b6437",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o66glp": {
+      "name": "小米手环 10 GLP",
+      "model_number": "M2459B1",
+      "product": "miwear.watch.o66glp",
+      "public": false,
+      "default": "3.2.7",
+      "versions": {
+        "3.2.7": {
+          "sha256": "6c0e88e2e788b28cd03c23ef2ab5e1329e5330a3819ed66955357fe18e9b6437",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n66gln": {
+      "name": "小米手环 9 GLN",
+      "model_number": "M2346B1",
+      "product": "miwear.watch.n66gln",
+      "public": false,
+      "default": "2.3.98",
+      "versions": {
+        "2.3.98": {
+          "sha256": "08dc79298923afc8e8c29690f86a36054283a7862253268059e7302c115663a0",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o66gln": {
+      "name": "小米手环 10 GLN",
+      "model_number": "M2458B1",
+      "product": "miwear.watch.o66gln",
+      "public": false,
+      "default": "3.2.7",
+      "versions": {
+        "3.2.7": {
+          "sha256": "6c0e88e2e788b28cd03c23ef2ab5e1329e5330a3819ed66955357fe18e9b6437",
+          "quick_app_note": null
+        }
+      }
+    },
+    "n66tc": {
+      "name": "小米手环 9 TC",
+      "model_number": "M2346B1",
+      "product": "miwear.watch.n66tc",
+      "public": false,
+      "default": "3.1.35",
+      "versions": {
+        "3.1.35": {
+          "sha256": "7e4e76d4b5b055eb0131698224ea65079de1e6bdcfe97fc07e94a67cc5632ebe",
+          "quick_app_note": null
+        },
+        "3.1.32": {
+          "sha256": "489f20502ae2ee371d06aac055a934ca9e1d9a0dd84ae4804409a8dc4eebc0ec",
+          "quick_app_note": null
+        },
+        "3.1.17": {
+          "sha256": "38d1681ec71b39acfdff9181fc9cc3aa5513a052ae1c17c550fc6b5d725bf711",
+          "quick_app_note": null
+        }
+      }
+    },
+    "p67tc": {
+      "name": "小米手环 10 Pro TC",
+      "model_number": "M2553B1",
+      "product": "miwear.watch.p67tc",
+      "public": false,
+      "default": "4.103.060",
+      "versions": {
+        "4.103.060": {
+          "sha256": "722993fbfdef2fe96456fe026ca8a28310a4c701f9a3e6e0e63498fdf6f1e603",
+          "quick_app_note": null
+        },
+        "4.103.053": {
+          "sha256": "4df172ed28cd7b9b9a558eec3d5de868691b23fe5e0e08f6cac8fc9aa3e29071",
+          "quick_app_note": null
+        },
+        "3.101.043": {
+          "sha256": "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9",
+          "quick_app_note": null
+        },
+        "3.101.036": {
+          "sha256": "17a1ea48d58117c50223faf36ecc66bd0d42828495ef9a219e84ef3168e11f71",
+          "quick_app_note": null
+        },
+        "3.101.028": {
+          "sha256": "a1d6e3e08a1c43dd142739c172896bfd271deb6786d218692c66ad76b047a3d1",
+          "quick_app_note": null
+        },
+        "3.101.021": {
+          "sha256": "5b17ada0842d2773694935cd1ead018d8ed38afc27dbff51b5062260cd98c0eb",
+          "quick_app_note": null
+        }
+      }
+    },
+    "p67gl": {
+      "name": "小米手环 10 Pro 国际版",
+      "model_number": "M2552B1",
+      "product": "miwear.watch.p67gl",
+      "public": false,
+      "default": "3.201.026",
+      "versions": {
+        "3.201.026": {
+          "sha256": "0cced8fc41585531b7b84a3a0343062ba0653715760d6326da38bf048cee07ad",
+          "quick_app_note": "no_service"
+        },
+        "3.201.016": {
+          "sha256": "a5a992722bf87ef94a1f57b422d8fd4d53ebcc6e15f0f9d4802375dbb8aa8e87",
+          "quick_app_note": "no_service"
+        }
+      }
+    },
+    "p67gln": {
+      "name": "小米手环 10 Pro GLN",
+      "model_number": "M2558B1",
+      "product": "miwear.watch.p67gln",
+      "public": false,
+      "default": "3.201.026",
+      "versions": {
+        "3.201.026": {
+          "sha256": "0cced8fc41585531b7b84a3a0343062ba0653715760d6326da38bf048cee07ad",
+          "quick_app_note": "no_service"
+        },
+        "3.201.016": {
+          "sha256": "a5a992722bf87ef94a1f57b422d8fd4d53ebcc6e15f0f9d4802375dbb8aa8e87",
+          "quick_app_note": "no_service"
+        }
+      }
+    },
+    "p67glt": {
+      "name": "小米手环 10 Pro GLT",
+      "model_number": "M2559B1",
+      "product": "miwear.watch.p67glt",
+      "public": false,
+      "default": "3.201.026",
+      "versions": {
+        "3.201.026": {
+          "sha256": "0cced8fc41585531b7b84a3a0343062ba0653715760d6326da38bf048cee07ad",
+          "quick_app_note": "no_service"
+        },
+        "3.201.016": {
+          "sha256": "a5a992722bf87ef94a1f57b422d8fd4d53ebcc6e15f0f9d4802375dbb8aa8e87",
+          "quick_app_note": "no_service"
+        }
+      }
+    },
+    "o66tc": {
+      "name": "小米手环 10 TC",
+      "model_number": "M2456B1",
+      "product": "miwear.watch.o66tc",
+      "public": false,
+      "default": "3.1.33",
+      "versions": {
+        "3.1.33": {
+          "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+          "quick_app_note": null
+        },
+        "3.1.28": {
+          "sha256": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
+          "quick_app_note": null
+        },
+        "3.1.26": {
+          "sha256": "d4e61778eee0b051fc599c3f7adb79b2d087c1636109a386fe18ec28d206f4e5",
+          "quick_app_note": null
+        },
+        "3.1.23": {
+          "sha256": "1a1bc068db451d136c533aae5ba4998af6cbe4fa5938f97330672baf801d99f2",
+          "quick_app_note": null
+        },
+        "3.1.16": {
+          "sha256": "435fd32b5a23e4ed81f712a7047fdcd4a4577fdfffa7a9f38e0d8bac7a6470d9",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q66ys": {
+      "name": "小米手环 11 YS",
+      "model_number": "M2617B1",
+      "product": "miwear.watch.q66ys",
+      "public": false,
+      "default": "4.100.230",
+      "versions": {
+        "4.100.230": {
+          "sha256": "8935222ef318c79dcb9138876cdd5c3cee52cf0830de5087d1fa1e34b918fc54",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q66tc": {
+      "name": "小米手环 11 TC",
+      "model_number": "M2617B1",
+      "product": "miwear.watch.q66tc",
+      "public": false,
+      "default": "4.100.211",
+      "versions": {
+        "4.100.211": {
+          "sha256": "ccb3eabf9de3745fcc8f81e2d7fc2251e8974df9119406b00e5b28fb528830b2",
+          "quick_app_note": null
+        },
+        "4.100.179": {
+          "sha256": "a93678a9bfff68dfa36fe3ff59f8ae2c4040156c75d7559bd3fe2ab2e90ac951",
+          "quick_app_note": null
+        },
+        "4.100.230": {
+          "sha256": "8935222ef318c79dcb9138876cdd5c3cee52cf0830de5087d1fa1e34b918fc54",
+          "quick_app_note": null
+        },
+        "4.100.215": {
+          "sha256": "6c340dca35b3b09ba12a4f1825684c07450189f64bbe41b03334fa19f4cf9269",
+          "quick_app_note": null
+        },
+        "4.100.188": {
+          "sha256": "a763dd721183f366d8b64d1e3a410b64674d1e864df09a7f9da3225108259718",
+          "quick_app_note": null
+        },
+        "4.100.177": {
+          "sha256": "6fc21448c6a382191b9ec2c5be444bc2b9c0a578ca4b3331f443210b2e37d06b",
+          "quick_app_note": null
+        },
+        "4.100.155": {
+          "sha256": "f1c824fef81d8c3b23db7ea6bb5eeb39ae3b480453b2fb2783ef96d704d0437f",
+          "quick_app_note": null
+        },
+        "4.100.139": {
+          "sha256": "a02b7af5959e1bb98d35a5b98dca075dd0aa8a4e02ebe00b8d6f7ec1fe9a1c16",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q66u": {
+      "name": "小米手环 11 U",
+      "model_number": "M2617B1",
+      "product": "miwear.watch.q66u",
+      "public": false,
+      "default": "4.100.211",
+      "versions": {
+        "4.100.211": {
+          "sha256": "ccb3eabf9de3745fcc8f81e2d7fc2251e8974df9119406b00e5b28fb528830b2",
+          "quick_app_note": null
+        },
+        "4.100.179": {
+          "sha256": "a93678a9bfff68dfa36fe3ff59f8ae2c4040156c75d7559bd3fe2ab2e90ac951",
+          "quick_app_note": null
+        },
+        "4.100.230": {
+          "sha256": "8935222ef318c79dcb9138876cdd5c3cee52cf0830de5087d1fa1e34b918fc54",
+          "quick_app_note": null
+        },
+        "4.100.215": {
+          "sha256": "6c340dca35b3b09ba12a4f1825684c07450189f64bbe41b03334fa19f4cf9269",
+          "quick_app_note": null
+        },
+        "4.100.188": {
+          "sha256": "a763dd721183f366d8b64d1e3a410b64674d1e864df09a7f9da3225108259718",
+          "quick_app_note": null
+        },
+        "4.100.177": {
+          "sha256": "6fc21448c6a382191b9ec2c5be444bc2b9c0a578ca4b3331f443210b2e37d06b",
+          "quick_app_note": null
+        },
+        "4.100.155": {
+          "sha256": "f1c824fef81d8c3b23db7ea6bb5eeb39ae3b480453b2fb2783ef96d704d0437f",
+          "quick_app_note": null
+        },
+        "4.100.139": {
+          "sha256": "a02b7af5959e1bb98d35a5b98dca075dd0aa8a4e02ebe00b8d6f7ec1fe9a1c16",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q65": {
+      "name": "REDMI Watch 7",
+      "model_number": "M2611W1",
+      "product": "miwear.watch.q65",
+      "public": false,
+      "default": "4.100.121",
+      "versions": {
+        "4.100.121": {
+          "sha256": "bb1b593bab89ff9dbf1f78f53732192201d38b58410be6b5a3b011486362536b",
+          "quick_app_note": null
+        },
+        "4.100.133": {
+          "sha256": "d3e0a75a0b938f4fe2d5495dc4f578c3fdd754384972413d1b24f0a9fcb74b06",
+          "quick_app_note": null
+        }
+      }
+    },
+    "p65gln": {
+      "name": "REDMI Watch 6 GLN",
+      "model_number": "M2560W1",
+      "product": "miwear.watch.p65gln",
+      "public": false,
+      "default": "3.200.087",
+      "versions": {
+        "3.200.087": {
+          "sha256": "9300a33517a18c96ff54abec7f488fa6fe05824556ae3d4e1bc7db3abc93b42f",
+          "quick_app_note": null
+        },
+        "3.200.085": {
+          "sha256": "a764975d15c43d61645dd4ea485dfb3a95b6f08975e79d333b43edd5fb460df3",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o66lj": {
+      "name": "小米手环 10 LJ",
+      "model_number": "M2456B1",
+      "product": "miwear.watch.o66lj",
+      "public": false,
+      "default": "3.1.33",
+      "versions": {
+        "3.1.33": {
+          "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+          "quick_app_note": null
+        },
+        "3.1.28": {
+          "sha256": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
+          "quick_app_note": null
+        },
+        "3.1.26": {
+          "sha256": "d4e61778eee0b051fc599c3f7adb79b2d087c1636109a386fe18ec28d206f4e5",
+          "quick_app_note": null
+        },
+        "3.1.23": {
+          "sha256": "1a1bc068db451d136c533aae5ba4998af6cbe4fa5938f97330672baf801d99f2",
+          "quick_app_note": null
+        },
+        "3.1.16": {
+          "sha256": "435fd32b5a23e4ed81f712a7047fdcd4a4577fdfffa7a9f38e0d8bac7a6470d9",
+          "quick_app_note": null
+        }
+      }
+    },
+    "o6610": {
+      "name": "小米手环 10 O6610",
+      "model_number": "M2507B1",
+      "product": "miwear.watch.o6610",
+      "public": false,
+      "default": "3.1.33",
+      "versions": {
+        "3.1.33": {
+          "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+          "quick_app_note": null
+        },
+        "3.1.28": {
+          "sha256": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
+          "quick_app_note": null
+        },
+        "3.1.26": {
+          "sha256": "d4e61778eee0b051fc599c3f7adb79b2d087c1636109a386fe18ec28d206f4e5",
+          "quick_app_note": null
+        },
+        "3.1.23": {
+          "sha256": "1a1bc068db451d136c533aae5ba4998af6cbe4fa5938f97330672baf801d99f2",
+          "quick_app_note": null
+        },
+        "3.1.16": {
+          "sha256": "435fd32b5a23e4ed81f712a7047fdcd4a4577fdfffa7a9f38e0d8bac7a6470d9",
+          "quick_app_note": null
+        }
+      }
+    },
+    "q65gl": {
+      "name": "REDMI Watch 7 Global",
+      "model_number": "M2612W1",
+      "product": "miwear.watch.q65gl",
+      "public": false,
+      "default": "4.100.121",
+      "versions": {
+        "4.100.121": {
+          "sha256": "bb1b593bab89ff9dbf1f78f53732192201d38b58410be6b5a3b011486362536b",
+          "quick_app_note": null
+        },
+        "4.100.133": {
+          "sha256": "d3e0a75a0b938f4fe2d5495dc4f578c3fdd754384972413d1b24f0a9fcb74b06",
+          "quick_app_note": null
+        }
+      }
+    }
+  },
+  "packages": {
+    "489f20502ae2ee371d06aac055a934ca9e1d9a0dd84ae4804409a8dc4eebc0ec": {
+      "bytes": 44018868,
+      "ap_sha256": "9c02dab4020b2cc9666ee7d34cf27d311b76aadcec519a38361bbcbd94c53264",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.n66cn-v3.1.32-8f14b979/miwear.watch.n66cn_v3.1.32_full_489f2050.bin"
+      ]
+    },
+    "7e4e76d4b5b055eb0131698224ea65079de1e6bdcfe97fc07e94a67cc5632ebe": {
+      "bytes": 44020365,
+      "ap_sha256": "03e838857f68a98688173053c19990571c44a561cbb90d92a7fa798c85a32522",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.n66nfc-v3.1.35-ae4d18d6/miwear.watch.n66nfc_v3.1.35_full_7e4e76d4.bin"
+      ]
+    },
+    "38d1681ec71b39acfdff9181fc9cc3aa5513a052ae1c17c550fc6b5d725bf711": {
+      "bytes": 44004114,
+      "ap_sha256": "9c4129a2bb62be559b31dce883715264862854504f44b47f6cf27f1e66888498",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.n66cn-v3.1.17-f83d72b8/miwear.watch.n66cn_v3.1.17_full_38d1681e.bin"
+      ]
+    },
+    "77174e6a39987ba6820796c3a20987c02fd3853fda0b85560bd5bddfad22deb4": {
+      "bytes": 50330500,
+      "ap_sha256": "3e264bc267431ec71843cc7c2e4acd928b9280ea39ee1cd888636adcebabf82f",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.n67cn-v3.1.190-5a75fc0d/miwear.watch.n67cn_v3.1.190_full_77174e6a.bin"
+      ]
+    },
+    "6d33afe200897d6c307f98738176d95c55e86ca568c4a4fb8d8f653c43924cd2": {
+      "bytes": 50328021,
+      "ap_sha256": "acb9b0e867140f09c90747c0ada98f340e2edb540eb69b999c4b78adbc102595",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.n67cn-v3.1.187-4e4231b0/miwear.watch.n67cn_v3.1.187_full_6d33afe2.bin"
+      ]
+    },
+    "a8274e4cb29c427e020d08b7be109478750fb883498fd4bab0aad2064ef7131c": {
+      "bytes": 50302103,
+      "ap_sha256": "4f43b325addd6d9e6e7c7e2a4d00ffe3f23d5fb1560d8fe503544002ac1f516b",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.n67cn-v3.1.175-de407e08/miwear.watch.n67cn_v3.1.175_full_a8274e4c.bin"
+      ]
+    },
+    "01591845f76e7ec83f20f454fc8de89ae0c583131400dd5956a2de5030cc1c4e": {
+      "bytes": 50301988,
+      "ap_sha256": "7b04219dd18da07f4e81be7fb42ceb0feffdb306fca9b70be2a7879d1f1e8315",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.n67cn-v3.1.171-13f7a366/miwear.watch.n67cn_v3.1.171_full_01591845.bin"
+      ]
+    },
+    "9017b45490b9f904494b120bf25441bbb034b83cdfbc3baafcd3132c729ae976": {
+      "bytes": 52187681,
+      "ap_sha256": "70e6ec72112965e496c00df811f433737fe62335e96c6d6cf2e5fd575132ab61",
+      "sources": [
+        "https://github.com/XiaomiFirmwareUpdaterReleases/wearables_firmware/releases/download/miwear.watch.n67gl-2.1.59/fea38d1b7eea32415cfb34f35dedf84f_upd_miwear.watch.n67gl.bin"
+      ]
+    },
+    "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f": {
+      "bytes": 54396985,
+      "ap_sha256": "f8d5e314c6297e43d24078c5dc1f3b7205612d9a49f8d29d2ec45a2f959b9df7",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o66cn-v3.1.33-838d70cc/miwear.watch.o66cn_v3.1.33_full_1426746f.bin",
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o66nfc-v3.1.33-492e2be8/miwear.watch.o66nfc_v3.1.33_full_1426746f.bin"
+      ]
+    },
+    "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b": {
+      "bytes": 54396577,
+      "ap_sha256": "fb726472416e99ba11d1c20ce8f0d4f0831a6e9a673d63bb5918e2c3921d8845",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o66cn-v3.1.28-fd7e95cf/miwear.watch.o66cn_v3.1.28_full_03ac3e2b.bin"
+      ]
+    },
+    "d4e61778eee0b051fc599c3f7adb79b2d087c1636109a386fe18ec28d206f4e5": {
+      "bytes": 54398028,
+      "ap_sha256": "185fc5737fa203ff3f109a282feca89a09c12d84bccd44fd7b61d74853f7fa49",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o66cn-v3.1.26-96e07763/miwear.watch.o66cn_v3.1.26_full_d4e61778.bin"
+      ]
+    },
+    "1a1bc068db451d136c533aae5ba4998af6cbe4fa5938f97330672baf801d99f2": {
+      "bytes": 54389730,
+      "ap_sha256": "ea455686bd4dcf55eab93ac03382734b20a959db1ec73448f8f6c8bd06773c50",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o66cn-v3.1.23-45483b24/miwear.watch.o66cn_v3.1.23_full_1a1bc068.bin"
+      ]
+    },
+    "435fd32b5a23e4ed81f712a7047fdcd4a4577fdfffa7a9f38e0d8bac7a6470d9": {
+      "bytes": 54317859,
+      "ap_sha256": "8df4bebc9fb2cc977ce3c945ba32f2c280660fed82b4f09bda80b3e9d0231bdf",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o66cn-v3.1.16-4d3fd107/miwear.watch.o66cn_v3.1.16_full_435fd32b.bin"
+      ]
+    },
+    "a4ce8564778624f8287ea91015867dc1725b649fbc10f2c4fa4b6813af7bc4d9": {
+      "bytes": 90739541,
+      "ap_sha256": "519307675665e4866d722a8119a98589c397b614ac3294cb87bfc86de45756ec",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p67cn-v3.101.043-c07896c1/miwear.watch.p67cn_v3.101.043_full_a4ce8564.bin"
+      ]
+    },
+    "722993fbfdef2fe96456fe026ca8a28310a4c701f9a3e6e0e63498fdf6f1e603": {
+      "bytes": 111812378,
+      "ap_sha256": "b9506f022a33fc54cc62af0458ae7f130e7b84f9e800d3e41279ac5c52cffa2f",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67cn-v4.103.060-7d687efe/miwear.watch.p67cn_v4.103.060_full_722993fb.bin"
+      ]
+    },
+    "4df172ed28cd7b9b9a558eec3d5de868691b23fe5e0e08f6cac8fc9aa3e29071": {
+      "bytes": 111771847,
+      "ap_sha256": "808c3c53f773611509011157305f69b183ef93986babdd007a36623008ca13b1",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67cn-v4.103.053-48749a58/miwear.watch.p67cn_v4.103.053_full_4df172ed.bin"
+      ]
+    },
+    "17a1ea48d58117c50223faf36ecc66bd0d42828495ef9a219e84ef3168e11f71": {
+      "bytes": 90342166,
+      "ap_sha256": "662d67f5e247e31e194d3161024890ba93b9d29d70b290fadb9aac8ce8ec3c81",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67cn-v3.101.036-79e00a4f/miwear.watch.p67cn_v3.101.036_full_17a1ea48.bin"
+      ]
+    },
+    "6534235d895ffd36adf57e5fde88110c51445439315e4c751a52a44e75251784": {
+      "bytes": 90342346,
+      "ap_sha256": "bd222f3da1aadc6e510870c24039c2b1802cdc3f65fc8027e276163801eb8cf2",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67cn-v3.101.028-9c98875c/miwear.watch.p67cn_v3.101.028_full_6534235d.bin"
+      ]
+    },
+    "5b17ada0842d2773694935cd1ead018d8ed38afc27dbff51b5062260cd98c0eb": {
+      "bytes": 90294663,
+      "ap_sha256": "e3a9b4320fcdf333954e9e2dfa885791c66d326c50592c1f022612bb62312159",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67cn-v3.101.021-6082c05a/miwear.watch.p67cn_v3.101.021_full_5b17ada0.bin"
+      ]
+    },
+    "a93678a9bfff68dfa36fe3ff59f8ae2c4040156c75d7559bd3fe2ab2e90ac951": {
+      "bytes": 66683899,
+      "ap_sha256": "307adabe0ff61c77be73d045a8260e279cddd131c7a535a2678eb34199278a2b",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66cn-v4.100.179-06b04b64/miwear.watch.q66cn_v4.100.179_full_a93678a9.bin"
+      ]
+    },
+    "ccb3eabf9de3745fcc8f81e2d7fc2251e8974df9119406b00e5b28fb528830b2": {
+      "bytes": 66960050,
+      "ap_sha256": "88b17bc5b6f7942985b59421ff0521ca37d14d51b388f0d8ad1ec2932e61126b",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q66nfc-v4.100.211-4ef26795/miwear.watch.q66nfc_v4.100.211_full_ccb3eabf.bin"
+      ]
+    },
+    "8935222ef318c79dcb9138876cdd5c3cee52cf0830de5087d1fa1e34b918fc54": {
+      "bytes": 73546641,
+      "ap_sha256": "44388c5afac1381767abd2c5e72605cb78b3697d9a812233d8f89369953c5f7c",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q66ys-v4.100.230-2cf807df/miwear.watch.q66ys_v4.100.230_full_8935222e.bin"
+      ]
+    },
+    "6c340dca35b3b09ba12a4f1825684c07450189f64bbe41b03334fa19f4cf9269": {
+      "bytes": 66959990,
+      "ap_sha256": "32de1cbed9dcf46d49b6f47764663033eefb70627ebf580442e764e40d17a1a6",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q66cn-v4.100.215-382e2833/miwear.watch.q66cn_v4.100.215_full_6c340dca.bin"
+      ]
+    },
+    "a763dd721183f366d8b64d1e3a410b64674d1e864df09a7f9da3225108259718": {
+      "bytes": 66914732,
+      "ap_sha256": "d8c517e3e9a7414876492e940e3e9d5b19de35619ceace1c079e3e097499e325",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q66tc-v4.100.188-09eb8437/miwear.watch.q66tc_v4.100.188_full_a763dd72.bin"
+      ]
+    },
+    "6fc21448c6a382191b9ec2c5be444bc2b9c0a578ca4b3331f443210b2e37d06b": {
+      "bytes": 66683957,
+      "ap_sha256": "ff74c6f467529963b6afd40669437d8ec39a02e48c10d0893739847b3ba3dc2b",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q66nfc-v4.100.177-7ff2a170/miwear.watch.q66nfc_v4.100.177_full_6fc21448.bin"
+      ]
+    },
+    "f1c824fef81d8c3b23db7ea6bb5eeb39ae3b480453b2fb2783ef96d704d0437f": {
+      "bytes": 66712457,
+      "ap_sha256": "ea0bdf1920cb30223d616432af00565ca67622e6468328f5eab155f8cdc2fb9f",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q66tc-v4.100.155-a874a06d/miwear.watch.q66tc_v4.100.155_full_f1c824fe.bin"
+      ]
+    },
+    "a02b7af5959e1bb98d35a5b98dca075dd0aa8a4e02ebe00b8d6f7ec1fe9a1c16": {
+      "bytes": 66701577,
+      "ap_sha256": "31ce82257f7c127950dc5070b86316730cf468a41f0d004559e41e7d923b2c74",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q66cn-v4.100.139-f4d62585/miwear.watch.q66cn_v4.100.139_full_a02b7af5.bin"
+      ]
+    },
+    "26b986cfcd8c4b2cd85aeacb0572defb1e38e9eee68c31d82c112150c8f86e8d": {
+      "bytes": 133878185,
+      "ap_sha256": "30ad2cbebc0b12849441e135508b7488899000c15eed6a85dd46c286c8559646",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-mijia.watch.n62-v4.8.0-e2b6a430/mijia.watch.n62_v4.8.0_full_26b986cf.bin"
+      ]
+    },
+    "87c451e61100c2ef92b24e91a897867cab6bcd0d1d9df929c9c13100f1cd6e95": {
+      "bytes": 149931067,
+      "ap_sha256": "ae71d608a3a55b75b2e6c296927b2d3b086e281a042517162bb42fd2bb6e2eed",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-mijia.watch.n62lte-v4.7.0-9d394a83/mijia.watch.n62lte_v4.7.0_full_87c451e6.bin"
+      ]
+    },
+    "6c364148207feee717bd4f2c86e75387a2515a2441c1cb24be55ace35e515550": {
+      "bytes": 104883676,
+      "ap_sha256": "0e946be972597db779a3fc980fd3a553d037a8078cb97637ddd17b3e608cf709",
+      "sources": [
+        "https://github.com/Aser-Mohamed/MiWatchesFirmwareArchive/releases/download/Xiaomi_Watch_S3_Global_2.6.0/xiaomi-watch-s3_global_2.6.0.zip"
+      ]
+    },
+    "a0cd41f486167e5f4791e6f4b45a897b356bd67b4fabeb76fd04dceee060281a": {
+      "bytes": 150820225,
+      "ap_sha256": "4f92fd88a7b3c8f8e22aa36c8c060faef241800b9bdcd53b37d1f9552d44a48c",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-mijia.watch.n62car-v5.3.0-65c2f47a/mijia.watch.n62car_v5.3.0_full_a0cd41f4.bin"
+      ]
+    },
+    "49a846968fcf3b9dab105ed047f91d3eac75e196eebd769ea471fbe227894e76": {
+      "bytes": 150835258,
+      "ap_sha256": "fb5d9798d685718947b3a60a338ca1aa0821309ead033f417c3617148651ac47",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-mijia.watch.n62cg-v5.4.0-5db870f7/mijia.watch.n62cg_v5.4.0_full_49a84696.bin"
+      ]
+    },
+    "f86aa1eb53c7305cfc8907f86a0df76ef7a9b37f364b73e1cdc71dddc538f557": {
+      "bytes": 197966092,
+      "ap_sha256": "cfcfe7de7c320c7188977a211fbf145af7b9122274502a5d2f31426eb89f81df",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-mijia.watch.o62-v3.201.79-88e9c536/mijia.watch.o62_v3.201.79_full_f86aa1eb.bin"
+      ]
+    },
+    "b0ac4b75faa287f9b8cb6e77f9ffa5f16c54b403f272e1ebff0acfbdf5fa3878": {
+      "bytes": 191143002,
+      "ap_sha256": "643a50e37a1fb38dfb312e267bb45cdf89014e5c509389a9ea0fdd81a4cee181",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-mijia.watch.o62-v3.101.47-51697781/mijia.watch.o62_v3.101.47_full_b0ac4b75.bin"
+      ]
+    },
+    "45a9a987bc501b8851fc6668901d1bc07a1d2b80c61d82213020a3e62968b437": {
+      "bytes": 199385001,
+      "ap_sha256": "19c3b196413213acdb4d9fab7d902fcf5e3bae0f4dc17759d6368981c98c0703",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-mijia.watch.o62lte-v3.202.79-48baa0eb/mijia.watch.o62lte_v3.202.79_full_45a9a987.bin"
+      ]
+    },
+    "7d80f0da8bb14514022536e7335809a652492f55e7419071b107a981bd456613": {
+      "bytes": 192562119,
+      "ap_sha256": "3b11c7f252d040d9f308b7ab545f16e8d26bf69323fb9fdaf810ee1ae684c284",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-mijia.watch.o62lte-v3.102.47-a018ab1f/mijia.watch.o62lte_v3.102.47_full_7d80f0da.bin"
+      ]
+    },
+    "e7f01d111f3283591c445abfb4e8b48209b9cf470a22ba76b62abe6123b764cd": {
+      "bytes": 183166124,
+      "ap_sha256": "44eaac5831cbae612ead1e371e26a5c142965605a8065605ec0db701a50b3c82",
+      "sources": [
+        "https://github.com/Aser-Mohamed/MiWatchesFirmwareArchive/releases/download/Xiaomi_Watch_S4_Global_5.4.2/xiaomi_watch_s4_global_5.4.2.zip"
+      ]
+    },
+    "a9933b6882bc56fd491cd947024efb1e5b16eb24ca68e660566e169cf5297c4b": {
+      "bytes": 171446968,
+      "ap_sha256": "86a8580db2f603101de017607b509b1968c10122c62c33323684bc13a54b9158",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-mijia.watch.n62s-v3.111.032-76c1801b/mijia.watch.n62s_v3.111.032_full_a9933b68.bin"
+      ]
+    },
+    "0d9cb699f49f9f254b7d685c462793c8e2a75562b92801a8e9fd3caea3b765e3": {
+      "bytes": 221459463,
+      "ap_sha256": "a75f4f5b3a4e89adebdea3b1e0a9c7ea9091fcd1621db74656dcff353e7406c7",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o63-v3.100.032-6e387e1f/miwear.watch.o63_v3.100.032_full_0d9cb699.bin"
+      ]
+    },
+    "acc1e8b096059e25e65761e200d2f4d0ff821388766434861926384d480a0a7e": {
+      "bytes": 214594049,
+      "ap_sha256": "2105f3b9509b48c622f0602869dff7ce2348b48ff912f6bf155ac4f50d4da05d",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o63-v3.100.006-28765c28/miwear.watch.o63_v3.100.006_full_acc1e8b0.bin"
+      ]
+    },
+    "02222e2c88d7332e8d1624cd666072f4e974370f769542db4cfc4f5960be240f": {
+      "bytes": 213521162,
+      "ap_sha256": "c60ec97e12de3959b03a5963f05ade29f7843af835e83a528d4ef1b55f3d6428",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-mijia.watch.o62m-v3.1.115-8b1b0682/mijia.watch.o62m_v3.1.115_full_02222e2c.bin"
+      ]
+    },
+    "477156f29cd4a3ab54fb29c36cf5c25ee79c5bf57210ab6cdb34f6f84ffd538c": {
+      "bytes": 307007471,
+      "ap_sha256": "bdcb435f793d536f8eaf7397f72ce04d6bd1eac0efa82ecf199bc25d2026ff37",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p62-v4.103.055-34d58218/miwear.watch.p62_v4.103.055_full_477156f2.bin"
+      ]
+    },
+    "b0978f9b24a89e8343c9df8545a094620c674fabb7019248fb11507f602630a0": {
+      "bytes": 307412445,
+      "ap_sha256": "c1cf43f06fdef008a6e0c9be2b5a79e292af1bacd79ce849710d6af729316066",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62-v4.103.084-f274fa0d/miwear.watch.p62_v4.103.084_full_b0978f9b.bin"
+      ]
+    },
+    "1547eec7307f30236c8a6b972e57cc8440538fd6c51778b08ddacbd98966fe96": {
+      "bytes": 276422965,
+      "ap_sha256": "e6fa318f3312d44733b534f65a4cc736c512935a5016117128b0535dbbc7a1b8",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62-v3.101.044-47615f87/miwear.watch.p62_v3.101.044_full_1547eec7.bin"
+      ]
+    },
+    "3e1bc02090a98205cc90e9c835e3273ba9cb2fffad01f864a7308b08565450d8": {
+      "bytes": 276400485,
+      "ap_sha256": "79b47a5fdc5adcefa00e296139e5090aa879da363289b9751fbdcf9f532a784b",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62-v3.101.038-61e5738f/miwear.watch.p62_v3.101.038_full_3e1bc020.bin"
+      ]
+    },
+    "5e104c90f9256cdda85c91c785874242646d39d8249e7ccb7fec298de32e093c": {
+      "bytes": 285730999,
+      "ap_sha256": "61c230ddab8f07715e0b5cefae058de11e0253d45c1e0615088d74b432d3a05c",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62-v3.102.036-731261bf/miwear.watch.p62_v3.102.036_full_5e104c90.bin"
+      ]
+    },
+    "37669458e5b5de510886b3fb8c03474b05f226fa511599ab446d347e3b12f1d2": {
+      "bytes": 285746184,
+      "ap_sha256": "aab5324beffb0e1627d7da3c65c255602d1e23d6bed31e4f6687465ebebd9456",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62-v3.102.035-87912b61/miwear.watch.p62_v3.102.035_full_37669458.bin"
+      ]
+    },
+    "dc75597ccf6b6d920d2b182bc726f5d48eb08a7000329a9eb80230d03d9e51c3": {
+      "bytes": 310347744,
+      "ap_sha256": "bfcd1a26547e0c367e3b5117666efc9b2ff3044703bd994a451abc6601f9ffdc",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p62lte-v4.113.071-106618ee/miwear.watch.p62lte_v4.113.071_full_dc75597c.bin"
+      ]
+    },
+    "e6b2d0dd3d4d229a95e4a52f953777e1f6ab62924195e49be0aceae04b939f79": {
+      "bytes": 310642416,
+      "ap_sha256": "ab02bd840af9fab34b46137190de9574e1f375b52a236c08e30f39743b1cedfd",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62lte-v4.113.084-8c25c071/miwear.watch.p62lte_v4.113.084_full_e6b2d0dd.bin"
+      ]
+    },
+    "4bc5da4b966e159bf847dd72f2b1a11903688f961c66ca12019a58b845ddd9a2": {
+      "bytes": 279304488,
+      "ap_sha256": "8e71a73e94d3e3c346ee04d8e8ff31ab7a4cded5b1956de44ed744c7a4d523d5",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62lte-v3.111.044-40b0102e/miwear.watch.p62lte_v3.111.044_full_4bc5da4b.bin"
+      ]
+    },
+    "fd052fd12346312a1813081c05dce37d1ec660f869e3d59e7cc8fc5054445f6f": {
+      "bytes": 279285789,
+      "ap_sha256": "7389d0fdcfe2fe7774cfe9a80468f963557c2cf6640cfe262dd39376ac130e0c",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62lte-v3.111.038-e149e54a/miwear.watch.p62lte_v3.111.038_full_fd052fd1.bin"
+      ]
+    },
+    "598173e8470cd2f50d760cba774874876785156e5dd7eb88dfcf2953946907ba": {
+      "bytes": 288441451,
+      "ap_sha256": "a16bfbe6afd5846d7221968105e8b39605b28e859019056332faac5f7d4d8b99",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62lte-v3.112.036-6db8c360/miwear.watch.p62lte_v3.112.036_full_598173e8.bin"
+      ]
+    },
+    "adbe74f0392aeb31dbd4950fd969b60034fd4a21541ac2a799e504a1dd3d7d55": {
+      "bytes": 288449081,
+      "ap_sha256": "f3b3b4b9fd673c0fa263a4917b8bc1bb7fdfa48c7f5dddf7a9ec4f2f007fb999",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p62lte-v3.112.035-6c600cab/miwear.watch.p62lte_v3.112.035_full_adbe74f0.bin"
+      ]
+    },
+    "4eabac7217a24fce2b43aa10fd3ae10e1f4c516e557f64f585c97e0c58f02570": {
+      "bytes": 381398826,
+      "ap_sha256": "b85ea1f94d907805b8af1e4b52329ef977c1833399a181b337caf74b15dcccc7",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.q63-v4.101.020-8b0f3f08/miwear.watch.q63_v4.101.020_full_4eabac72.bin"
+      ]
+    },
+    "a63379481cac5fb47532c695db75e54467e0a445152eaf1043b488ccc2bf2220": {
+      "bytes": 381331984,
+      "ap_sha256": "e9a6c823999acd6ab524d94cd8992e0a7548f60734fb28e134c03fdf13ac7d61",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q63-v4.101.038-88f68fc2/miwear.watch.q63_v4.101.038_full_a6337948.bin"
+      ]
+    },
+    "5cbe8fcf0053966c6d4129e8f1c9143c7d233ae5d5447d9ef5f74ef0dac97a4f": {
+      "bytes": 381398767,
+      "ap_sha256": "a31a4c08c4f7439720ffb97d801fe048c425fbd1501669366fd4889248fbbfa5",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q63-v4.101.026-b9792a93/miwear.watch.q63_v4.101.026_full_5cbe8fcf.bin"
+      ]
+    },
+    "987d7afed0b598f48040d16921574eed16cc7726aabfdcfc62d5cab2061b2063": {
+      "bytes": 104371893,
+      "ap_sha256": "1e510ba5d1cfa5ff49e58aeb89ffcc39fe9742ac1331929c314ad69ee21f3174",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o65-v3.100.105-03b57329/miwear.watch.o65_v3.100.105_full_987d7afe.bin"
+      ]
+    },
+    "ba16af3e97db3dc5bb4f6ad5f5f3dd99aad643ed0ee2d9c098b95d32b6dc16c1": {
+      "bytes": 104373426,
+      "ap_sha256": "a9f602106866bb79be978bca9f47bb6b00b1a9d739fa99af8c7a48ef796eefa2",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o65-v3.100.102-80af66f2/miwear.watch.o65_v3.100.102_full_ba16af3e.bin"
+      ]
+    },
+    "0447148904532256cf75e161e3e3139d47d4f34bfb669d5ce879831f6debec71": {
+      "bytes": 104370416,
+      "ap_sha256": "fe5ff826d46e52b814b682c392436770b2c8625915004a689fc5aa183894eac4",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o65-v3.100.096-27aa6a68/miwear.watch.o65_v3.100.096_full_04471489.bin"
+      ]
+    },
+    "b1ade3368a4fee31bb9735e6a6e9f26aa87872e0bccacbd9a4d871208c2ace8a": {
+      "bytes": 101857654,
+      "ap_sha256": "ca189f0ec40c49843cdcd09cf750a6a191fbf6f9999803d59c25b3e315669a51",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.o65-v3.100.038-325839d0/miwear.watch.o65_v3.100.038_full_b1ade336.bin"
+      ]
+    },
+    "5ad781562380974ce79df192ae01f86af52cccc1d36c5d15fb1484bd7372c0ed": {
+      "bytes": 182584343,
+      "ap_sha256": "5854008a0df5e2d2a04e0dc1187403bcbf56c7b0254d6c5d589cbb311457f400",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o65m-v3.110.078-7f9ec178/miwear.watch.o65m_v3.110.078_full_5ad78156.bin"
+      ]
+    },
+    "e71295c4a7469c22ea81c165be79f39fcb4f68225bc4b963cecee8f305a6427e": {
+      "bytes": 182580577,
+      "ap_sha256": "34483d1796430a60148b204188cf52f6951ecefff7d4c5f31a0705b0901b0597",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o65m-v3.110.075-b157c90e/miwear.watch.o65m_v3.110.075_full_e71295c4.bin"
+      ]
+    },
+    "d8cd831c63e508829f1ed6e074a71bee61bb4db96513b2ce5d15cf9161d5ed81": {
+      "bytes": 180090348,
+      "ap_sha256": "5855970beb89ab811ee841ffb4d61bb414cc018a1a50350d245fd73a12031bb6",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o65m-v3.110.029-9bcad5ff/miwear.watch.o65m_v3.110.029_full_d8cd831c.bin"
+      ]
+    },
+    "662aa7db5dd7ec98c4b7da0f7bec3066478ff45563c57b4cf3f16a2558cbc987": {
+      "bytes": 120039968,
+      "ap_sha256": "a19b601477569765103eaf468b937bd8026b4d68ffa5c896bde222a79e475858",
+      "sources": [
+        "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.p65-v3.100.043-5f6695f4/miwear.watch.p65_v3.100.043_full_662aa7db.bin"
+      ]
+    },
+    "3036eae133d30bb0e24811ca52468511bf3a8afa339846b2206d7c8f2d6616d8": {
+      "bytes": 120041001,
+      "ap_sha256": "0bf712b6f4f65034fd84612640394cbdfd732f65e3f968fed782296fc19760cf",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p65-v3.100.039-6e40f1ad/miwear.watch.p65_v3.100.039_full_3036eae1.bin"
+      ]
+    },
+    "29136140c15c9493b496795e4eb9beda8a9b40d010f7ae31c5fcd0d9237530a8": {
+      "bytes": 120043876,
+      "ap_sha256": "ad3701867dd2c6a74cfefd2f8506269471822a521479c92825c9d26558a13620",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p65-v3.100.031-8b23c927/miwear.watch.p65_v3.100.031_full_29136140.bin"
+      ]
+    },
+    "bcbffc95f7438fafecc1ff7a04654cddc2058167116e3173ae94972c70be9b6c": {
+      "bytes": 121136934,
+      "ap_sha256": "88f4b3e21794af3f70969540c5c5230d105a2995bda1159a892973bbf9e21cd9",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p65-v3.100.023-c44ca3c9/miwear.watch.p65_v3.100.023_full_bcbffc95.bin"
+      ]
+    },
+    "cec69acae51bdf7e71ad4d4978846518f156ee79cfe89baec6d9ff6624b9f359": {
+      "bytes": 111872475,
+      "ap_sha256": "e8a834cc4a41779e086885212e930638ed8cc3aa26f18b8eb9d85e929045ae92",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p65-v3.1.225-71c2f10e/miwear.watch.p65_v3.1.225_full_cec69aca.bin"
+      ]
+    },
+    "b54044c3bc5da403a2e06ad76b35333e1cdf2ca0cdbdcf7e5410bb80db962649": {
+      "bytes": 111873543,
+      "ap_sha256": "ab8e833e3383c136a935610994edd949a7f5e23cce6ab60f5a76e6f4ba8d38b4",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p65-v3.1.221-355d89d3/miwear.watch.p65_v3.1.221_full_b54044c3.bin"
+      ]
+    },
+    "a46d53d6f45449a835685d51753735b62c158b733fc904f5826d5aaa0d4475ce": {
+      "bytes": 111869884,
+      "ap_sha256": "896c6ce75fabfa597c359171fce0cda0f146e17fbbcbad99ead78f3467842525",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p65-v3.1.209-866785ba/miwear.watch.p65_v3.1.209_full_a46d53d6.bin"
+      ]
+    },
+    "a764975d15c43d61645dd4ea485dfb3a95b6f08975e79d333b43edd5fb460df3": {
+      "bytes": 108157057,
+      "ap_sha256": "8efdd1867126c7ed4a674e0a0ce5f44d92d53b19da2e5acc532c5752cb0bd98b",
+      "sources": [
+        "https://github.com/Aser-Mohamed/MiWatchesFirmwareArchive/releases/download/REDMI_Watch_6_Global_3.200.085/redmi_watch_6_global_3.200.085.zip"
+      ]
+    },
+    "9300a33517a18c96ff54abec7f488fa6fe05824556ae3d4e1bc7db3abc93b42f": {
+      "bytes": 108116134,
+      "ap_sha256": "9e21c674f1b4d409bea3c804eaa84227bfb8d3fad6c47f4574d73d98c51d0731",
+      "sources": [
+        "https://github.com/XiaomiFirmwareUpdaterReleases/wearables_firmware/releases/download/miwear.watch.p65gl-3.200.087/8a0e4eb8916bf66db0fc496f98e178f9_upd_miwear.watch.p65gl.bin"
+      ]
+    },
+    "48c0c9ed4506267c16de40ebc0820428e2d5474c4f2831ce7779fcaf1793122d": {
+      "bytes": 223786176,
+      "ap_sha256": "883bb23775b9fa5b989870f02afe2532e63a6b17e07808b16a6a5d56e01aad55",
+      "sources": [
+        "https://github.com/XiaomiFirmwareUpdaterReleases/wearables_firmware/releases/download/miwear.watch.o63w-3.2.76/18943ca1b0850e641cdbb410352ec2b9_upd_miwear.watch.o63w.bin"
+      ]
+    },
+    "521f0c96b3fa6858d33152c5864c81a28377230d985eab5a080bbeb84679f25c": {
+      "bytes": 384465709,
+      "ap_sha256": "cbf2fb1e42520a1977aa196e646de7137e8ca04a1a6fd68d79561a2cb093d0c2",
+      "sources": [
+        "https://github.com/XiaomiFirmwareUpdaterReleases/wearables_firmware/releases/download/miwear.watch.q63gl-4.201.050/0b50ad53c2d389608acd407c1e521848_upd_miwear.watch.q63gl.bin"
+      ]
+    },
+    "fb04bf9e6006cdac46ec208004d480c06a0090928f62aa87518a34493e6e00e5": {
+      "bytes": 278296411,
+      "ap_sha256": "a59f15df021560a33ae51c8761b0322291c1eedf1fcddb940704f74fad178d58",
+      "sources": [
+        "https://github.com/XiaomiFirmwareUpdaterReleases/wearables_firmware/releases/download/miwear.watch.p62g-3.222.007/7f4cdb2bcc3462af203a2dee2e2381f5_upd_miwear.watch.p62g.bin"
+      ]
+    },
+    "9b9c9726961d972eae394c8d4d92229d87dd0da6a05021546040846ca00681eb": {
+      "bytes": 66574955,
+      "ap_sha256": "1ba95430d93e67abbeb50861f98497d01330d782150e890bca4dcc8200ab1d4a",
+      "sources": [
+        "https://github.com/XiaomiFirmwareUpdaterReleases/wearables_firmware/releases/download/miwear.watch.q66gl-4.200.086/6bc06240f5dea0b04c7c2815d7954e7f_upd_miwear.watch.q66gl.bin"
+      ]
+    },
+    "fea6a21d71c4575e8a89dd986d3491819dc53cc166390f94c15b454a32c578d6": {
+      "bytes": 92224260,
+      "ap_sha256": "dc14ca384d25fb8934ea5c9d0df8a09150276bf784b4f6d39943028beed95122",
+      "sources": [
+        "https://github.com/XiaomiFirmwareUpdaterReleases/wearables_firmware/releases/download/miwear.watch.o65w-2.2.111/bf83e3c8b4ee4519c7e3889e1bb59d0a_upd_miwear.watch.o65w.bin"
+      ]
+    },
+    "08dc79298923afc8e8c29690f86a36054283a7862253268059e7302c115663a0": {
+      "bytes": 43410024,
+      "ap_sha256": "7c0115d92f7aa5d22dcb3f9a1ff0614904d736609d2d29eebc32f9ab3f7ebab1",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.n66gl-v2.3.98-c294afb6/miwear.watch.n66gl_v2.3.98_full_08dc7929.bin"
+      ]
+    },
+    "6c0e88e2e788b28cd03c23ef2ab5e1329e5330a3819ed66955357fe18e9b6437": {
+      "bytes": 52727815,
+      "ap_sha256": "e6bda6749acc3fbf634c49bf732b6fa720e33a0418ac687ec7dda833e713c9a8",
+      "sources": [
+        "https://github.com/XiaomiFirmwareUpdaterReleases/wearables_firmware/releases/download/miwear.watch.o66gl-3.2.7/9ad0c977acd5c3e057846d82ac599126_upd_miwear.watch.o66gl.bin"
+      ]
+    },
+    "a1d6e3e08a1c43dd142739c172896bfd271deb6786d218692c66ad76b047a3d1": {
+      "bytes": 90341009,
+      "ap_sha256": "bd222f3da1aadc6e510870c24039c2b1802cdc3f65fc8027e276163801eb8cf2",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67tc-v3.101.028-23bacffb/miwear.watch.p67tc_v3.101.028_full_a1d6e3e0.bin"
+      ]
+    },
+    "0cced8fc41585531b7b84a3a0343062ba0653715760d6326da38bf048cee07ad": {
+      "bytes": 70729723,
+      "ap_sha256": "66701c11073aebbd1d925cb6e097aa56a3101fc747d9f0fc280cd250dce72a40",
+      "sources": [
+        "https://github.com/XiaomiFirmwareUpdaterReleases/wearables_firmware/releases/download/miwear.watch.p67gl-3.201.026/e34148c0806208d86071600eb725887b_upd_miwear.watch.p67gl.bin"
+      ]
+    },
+    "a5a992722bf87ef94a1f57b422d8fd4d53ebcc6e15f0f9d4802375dbb8aa8e87": {
+      "bytes": 70152210,
+      "ap_sha256": "a3b856338683dcefa8913d8ccbd10f8b4472751d76a91c8dca21eb1c59ae2b65",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.p67gln-v3.201.016-24c14545/miwear.watch.p67gln_v3.201.016_full_a5a99272.bin"
+      ]
+    },
+    "bb1b593bab89ff9dbf1f78f53732192201d38b58410be6b5a3b011486362536b": {
+      "bytes": 173705914,
+      "ap_sha256": "68276069f633cd4bdd82ff9df1e4366606afc7e62155755ba50fd35727440d9b",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q65-v4.100.121-f9a7de67/miwear.watch.q65_v4.100.121_full_bb1b593b.bin"
+      ]
+    },
+    "d3e0a75a0b938f4fe2d5495dc4f578c3fdd754384972413d1b24f0a9fcb74b06": {
+      "bytes": 169684683,
+      "ap_sha256": "15b390c64f29911ed22b271fc9ec0c9cfe236878098717bf8d8a51a9042c8d8e",
+      "sources": [
+        "https://github.com/AstralSightStudios/MiWearFirmwareArchives/releases/download/firmware-miwear.watch.q65-v4.100.133-c040cb4a/miwear.watch.q65_v4.100.133_full_d3e0a75a.bin"
+      ]
+    }
+  }
+}
