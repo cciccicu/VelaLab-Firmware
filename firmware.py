@@ -59,7 +59,7 @@ def main():
     parser = argparse.ArgumentParser(description="按板型归档 VelaLab 原厂全量固件")
     parser.add_argument("command", choices=["list", "fetch", "verify"])
     parser.add_argument("targets", nargs="*", metavar="板型[@版本]")
-    parser.add_argument("--all", action="store_true", help="包含实验板型的所有版本")
+    parser.add_argument("--all", action="store_true", help="包含所有板型和固件版本")
     parser.add_argument("--directory", type=Path, default=ROOT / "archive", help="本地存档目录")
     parser.add_argument("--cache", type=Path, help="从 VelaLab 缓存导入已有包，缺少时才下载")
     parser.add_argument("--jobs", type=int, default=2, help="同时处理的文件数")
@@ -83,8 +83,9 @@ def main():
             selected[sha] = packages[sha]
             if args.command == "list":
                 star = "*" if dev["default"] == v else " "
-                label = "公开" if dev["public"] else "实验"
-                note = {None: "", "no_service": "无快应用服务", "launch_crash": "快应用启动崩溃"}[entry["quick_app_note"]]
+                label = "标准版" if dev["primary"] == board else "同系列 " + dev["primary"]
+                note = {None: "", "no_service": "无快应用服务", "launch_crash": "快应用启动崩溃",
+                        "limited_launcher": "原厂界面无法启动第三方快应用"}[entry["quick_app_note"]]
                 print(f"{star} {board}@{v:<12} {label}  {dev['name']}  {note}".rstrip())
     if args.command == "list":
         return 0

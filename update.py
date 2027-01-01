@@ -4,14 +4,15 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+ARCHIVE = "https://github.com/cciccicu/VelaLab-Firmware/releases/download/"
 
 
-def build(rows):
+def build(rows, previous):
     devices, packages = {}, {}
     for row in rows:
         board, version = row["target"].split("@")
         device = devices.setdefault(board, {
-            key: row[key] for key in ("name", "model_number", "product", "public")
+            key: row[key] for key in ("name", "model_number", "product", "primary")
         })
         if row["default"]:
             device["default"] = version
@@ -22,11 +23,16 @@ def build(rows):
         package = packages.setdefault(sha, {
             "bytes": row["bytes"], "ap_sha256": row["ap_sha256"], "sources": []
         })
-        if row["url"] not in package["sources"]:
-            package["sources"].append(row["url"])
+        url = row["url"]
+        if url.startswith(ARCHIVE):
+            if sha not in previous:
+                raise ValueError(f"{board}@{version} 未登记上游来源，请先从社区原包地址生成目录")
+            package["sources"] = previous[sha]["sources"].copy()
+        elif url not in package["sources"]:
+            package["sources"].append(url)
         versions[version] = {"sha256": sha, "quick_app_note": row["quick_app_note"]}
-    if not devices or all(d["public"] for d in devices.values()):
-        raise ValueError("缺少实验板型，请按 README 启用 velalab_device_lab")
+    if not devices:
+        raise ValueError("未找到设备预设")
     return {"devices": devices, "packages": packages}
 
 
@@ -34,19 +40,21 @@ def table(catalog, release=None):
     devices, packages = catalog["devices"], catalog["packages"]
     total = sum(p["bytes"] for p in packages.values()) / 1e9
     targets = sum(len(d["versions"]) for d in devices.values())
+    primary = [b for b, d in devices.items() if b == d["primary"]]
     lines = ["# 固件目录", "",
-             f"{len(devices)} 个板型，{targets} 个版本组合，{len(packages)} 份全量包，共 {total:.2f} GB。",
+             f"{len(primary)} 款设备，{len(devices)} 个板型，{targets} 个版本组合，{len(packages)} 份全量包，共 {total:.2f} GB。",
              "加粗为默认版本。快应用限制在对应版本旁标注。"]
     if release:
-        base = f"https://github.com/cciccicu/VelaLab-Firmware/releases/download/{release}"
+        base = ARCHIVE + release
         lines.append(f"点击版本号下载本仓库的固件存档（{release}），点击「来源」访问上游原包。")
     else:
         lines.append("点击版本号访问上游原包。")
     lines.append("")
-    for public, heading in [(True, "公开预设"), (False, "实验板型")]:
+    for model in primary:
+        heading = devices[model]["name"]
         lines.extend([f"## {heading}", "", "| 机型 | 板型 | 型号 | 固件 |", "| --- | --- | --- | --- |"])
         for board, d in devices.items():
-            if d["public"] != public:
+            if d["primary"] != model:
                 continue
             cells = []
             for version, entry in d["versions"].items():
@@ -56,6 +64,7 @@ def table(catalog, release=None):
                 if version == d["default"]:
                     label = f"**{label}**"
                 note = {None: "", "no_service": "（无快应用服务）",
+                        "limited_launcher": "（原厂界面无法启动第三方快应用）",
                         "launch_crash": "（快应用启动崩溃）"}[entry["quick_app_note"]]
                 if release:
                     label += f" [来源](<{source}>)"
@@ -73,7 +82,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     lines = args.input.read_text(encoding="utf-8-sig").splitlines()
     data, = [json.loads(line[len(marker):]) for line in lines if line.startswith(marker)]
-    catalog = build(data)
+    previous = json.loads((ROOT / "catalog.json").read_text(encoding="utf8"))["packages"]
+    catalog = build(data, previous)
     rendered = table(catalog, args.release)
     (ROOT / "catalog.json").write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf8")
     (ROOT / "CATALOG.md").write_text(rendered, encoding="utf8")
