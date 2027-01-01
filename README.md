@@ -1,10 +1,10 @@
 # VelaLab Firmware
 
-[按机型下载固件](CATALOG.md) · [全部存档](https://github.com/cciccicu/VelaLab-Firmware/releases) · [机器可读目录](catalog.json) · [逐板型验证记录](https://github.com/cciccicu/VelaLab/blob/main/docs/FIRMWARE_COVERAGE.md)
+[按机型下载固件](CATALOG.md) · [全部存档](https://github.com/cciccicu/VelaLab-Firmware/releases) · [机器可读目录](catalog.json) · [机型与固件支持](https://github.com/cciccicu/VelaLab/blob/main/docs/FIRMWARE_COVERAGE.md)
 
 这里保存 VelaLab 原厂固件模拟器使用的全量 OTA。首批 [2027-01-01 存档](https://github.com/cciccicu/VelaLab-Firmware/releases/tag/ota-2027-01-01)包含 **84 份原包，共 12.61 GB**，覆盖 55 个板型的 155 种版本组合。
 
-打开[固件目录](CATALOG.md)，点击版本号下载存档，或点击「来源」查看社区原包。访问私有存档需要使用有仓库权限的 GitHub 账号。共用相同固件的机型只保存一份附件，例如手环 10 和手环 10 NFC 的 3.1.33 共用同一个文件。
+打开[固件目录](CATALOG.md)，点击版本号下载存档，或点击「来源」查看社区原包。共用相同固件的机型只保存一份附件，例如手环 10 和手环 10 NFC 的 3.1.33 共用同一个文件。
 
 ## 从存档创建设备
 
@@ -42,7 +42,7 @@ python firmware.py verify --all
 
 `--all` 会包含实验板型和所有历史版本，空间需求见目录。`--cache` 只读取指定缓存中已登记的文件。未命中时按目录中的首个来源下载。每份文件校验长度和完整 SHA-256，再移入 `archive/`。已有文件会原地校验，失败时报告文件名并保留原件。命令结束时若有失败，退出码为 1。中断后可再次执行同一命令补齐缺件。
 
-Git 跟踪索引、说明和维护工具。固件作为 Release 附件单独保存，`archive/` 仅供本地使用。原始下载地址保留在 `catalog.json` 的 `sources` 中。固件权利归原权利人所有。
+Git 跟踪索引、说明和维护工具。固件作为 Release 附件单独保存，`archive/` 仅供本地使用。原始下载地址保留在 `catalog.json` 的 `sources` 中。固件权利归原权利人所有。感谢以下社区项目整理和提供原始下载地址。
 
 ## 首批存档来源
 
