@@ -138,6 +138,10 @@
           "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
           "quick_app_note": null
         },
+        "4.105.002": {
+          "sha256": "0991069d217fcccd507d9c7ce1fc20acb834d807189193cc178073fdfcf87ca7",
+          "quick_app_note": null
+        },
         "3.1.28": {
           "sha256": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
           "quick_app_note": null
@@ -165,6 +169,10 @@
       "versions": {
         "3.1.33": {
           "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+          "quick_app_note": null
+        },
+        "4.105.002": {
+          "sha256": "0991069d217fcccd507d9c7ce1fc20acb834d807189193cc178073fdfcf87ca7",
           "quick_app_note": null
         },
         "3.1.28": {
@@ -248,6 +256,10 @@
           "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
           "quick_app_note": null
         },
+        "4.105.002": {
+          "sha256": "0991069d217fcccd507d9c7ce1fc20acb834d807189193cc178073fdfcf87ca7",
+          "quick_app_note": null
+        },
         "3.1.28": {
           "sha256": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
           "quick_app_note": null
@@ -277,6 +289,10 @@
           "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
           "quick_app_note": null
         },
+        "4.105.002": {
+          "sha256": "0991069d217fcccd507d9c7ce1fc20acb834d807189193cc178073fdfcf87ca7",
+          "quick_app_note": null
+        },
         "3.1.28": {
           "sha256": "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b",
           "quick_app_note": null
@@ -304,6 +320,10 @@
       "versions": {
         "3.1.33": {
           "sha256": "1426746fd27162496363d7a80b1a7b0ff803db71a719089f9de9c66ec75c1b2f",
+          "quick_app_note": null
+        },
+        "4.105.002": {
+          "sha256": "0991069d217fcccd507d9c7ce1fc20acb834d807189193cc178073fdfcf87ca7",
           "quick_app_note": null
         },
         "3.1.28": {
@@ -1186,6 +1206,13 @@
       "sources": [
         "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o66cn-v3.1.33-838d70cc/miwear.watch.o66cn_v3.1.33_full_1426746f.bin",
         "https://github.com/hrk666666/firmware-archives-public/releases/download/firmware-miwear.watch.o66nfc-v3.1.33-492e2be8/miwear.watch.o66nfc_v3.1.33_full_1426746f.bin"
+      ]
+    },
+    "0991069d217fcccd507d9c7ce1fc20acb834d807189193cc178073fdfcf87ca7": {
+      "bytes": 54943864,
+      "ap_sha256": "b6dee8f0ad7dd170ea10692905972e27c9099e60d0f1f501ba287b95cd2da4cb",
+      "sources": [
+        "https://github.com/cciccicu/VelaLab-Firmware/releases/download/ota-2027-01-01/miwear.watch.o6610_v4.105.002_full_0991069d.bin"
       ]
     },
     "03ac3e2b832596ebdd6563e81c7a02bfa46161e15e31109bd1a697946142034b": {

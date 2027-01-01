@@ -25,9 +25,10 @@ def build(rows, previous):
         })
         url = row["url"]
         if url.startswith(ARCHIVE):
-            if sha not in previous:
-                raise ValueError(f"{board}@{version} 未登记上游来源，请先从社区原包地址生成目录")
-            package["sources"] = previous[sha]["sources"].copy()
+            if sha in previous:
+                package["sources"] = previous[sha]["sources"].copy()
+            elif url not in package["sources"]:
+                package["sources"].append(url)
         elif url not in package["sources"]:
             package["sources"].append(url)
         versions[version] = {"sha256": sha, "quick_app_note": row["quick_app_note"]}
